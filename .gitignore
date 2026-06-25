@@ -1,0 +1,38 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+venv/
+env/
+.venv/
+
+# Django
+
+db.sqlite3
+media/
+staticfiles/
+
+# IDE
+
+.idea/
+.vscode/
+
+# Environment Variables
+
+.env
+
+# DeepFace / Models
+
+.deepface/
+*.h5
+*.onnx
+*.pb
+
+# OS Files
+
+.DS_Store
+Thumbs.db
