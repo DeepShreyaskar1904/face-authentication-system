@@ -1,0 +1,43 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Authentication System</title>
+
+    <link rel="stylesheet"
+          href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+{% if messages %}
+    {% for message in messages %}
+        {% if message.tags == 'success' %}
+            <div class="popup">
+                <div class="success-icon"></div>
+
+                <div class="popup-text">
+                    <h3>Success</h3>
+                    <p>{{ message }}</p>
+                </div>
+            </div>
+        {% else %}
+            <div class="popup">
+                <div class="error-icon"></div>
+
+                <div class="popup-text">
+                    <h3>Error</h3>
+                    <p>{{ message }}</p>
+                </div>
+            </div>
+        {% endif %}
+    {% endfor %}
+{% endif %}
+
+<div class="container">
+    {% block content %}
+    {% endblock %}
+</div>
+
+</body>
+</html>

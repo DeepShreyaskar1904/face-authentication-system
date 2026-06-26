@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>
+    Welcome {{ request.user.username }}
+</h1>
+
+<p>
+    Face Authentication System
+</p>
+
+<br>
+
+<a class="btn"
+   href="{% url 'logout' %}">
+    Logout
+</a>
+
+{% endblock %}

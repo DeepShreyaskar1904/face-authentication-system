@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Face Authentication System</h1>
+
+<p>
+    <a class="btn" href="{% url 'register' %}">
+        Register
+    </a>
+</p>
+
+<br>
+
+<p>
+    <a class="btn" href="{% url 'login' %}">
+        Login with Password
+    </a>
+</p>
+
+<br>
+
+<p>
+    <a class="btn" href="{% url 'face_login' %}">
+        Login with Face
+    </a>
+</p>
+
+{% endblock %}

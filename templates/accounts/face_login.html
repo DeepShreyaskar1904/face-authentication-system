@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Face Login</h1>
+
+<form method="POST"
+      enctype="multipart/form-data">
+
+    {% csrf_token %}
+
+    <input
+        type="file"
+        name="face_image"
+        required
+    >
+
+    <button type="submit">
+        Login With Face
+    </button>
+
+</form>
+
+<br>
+
+<a href="{% url 'login' %}">
+    Email Login
+</a>
+
+{% endblock %}
